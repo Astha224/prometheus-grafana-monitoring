@@ -1,0 +1,11 @@
+# Hide sensitive files
+alertmanager.yml
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Mac
+.DS_Store
+
